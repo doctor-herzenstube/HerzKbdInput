@@ -1,0 +1,85 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\code\\source\\HerzKdb\\HerzKdb\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B2C3D4E5-F6A7-8901-BCDE-F12345678901}|HerzKdbClient.vcxproj|C:\\code\\source\\HerzKdb\\HerzKdb\\HerzKdbClient.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B2C3D4E5-F6A7-8901-BCDE-F12345678901}|HerzKdbClient.vcxproj|solutionrelative:HerzKdbClient.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|KeyboardControl.vcxproj|C:\\code\\source\\HerzKdb\\HerzKdb\\keyboard_control.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|KeyboardControl.vcxproj|solutionrelative:keyboard_control.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\code\\source\\HerzKdb\\HerzKdb\\HerzKdbDLL.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:HerzKdbDLL.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B86FC1CA-3C12-5370-4363-8F53A646DA8A}|HerzKdb.vcxproj|C:\\code\\source\\HerzKdb\\HerzKdb\\main.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B86FC1CA-3C12-5370-4363-8F53A646DA8A}|HerzKdb.vcxproj|solutionrelative:main.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HerzKdbDLL.cpp",
+              "DocumentMoniker": "C:\\code\\source\\HerzKdb\\HerzKdb\\HerzKdbDLL.cpp",
+              "RelativeDocumentMoniker": "HerzKdbDLL.cpp",
+              "ToolTip": "C:\\code\\source\\HerzKdb\\HerzKdb\\HerzKdbDLL.cpp",
+              "RelativeToolTip": "HerzKdbDLL.cpp",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-02T01:35:24.426Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HerzKdbClient.c",
+              "DocumentMoniker": "C:\\code\\source\\HerzKdb\\HerzKdb\\HerzKdbClient.c",
+              "RelativeDocumentMoniker": "HerzKdbClient.c",
+              "ToolTip": "C:\\code\\source\\HerzKdb\\HerzKdb\\HerzKdbClient.c*",
+              "RelativeToolTip": "HerzKdbClient.c*",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAAA8AAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2025-10-27T17:37:20.842Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "keyboard_control.c",
+              "DocumentMoniker": "C:\\code\\source\\HerzKdb\\HerzKdb\\keyboard_control.c",
+              "RelativeDocumentMoniker": "keyboard_control.c",
+              "ToolTip": "C:\\code\\source\\HerzKdb\\HerzKdb\\keyboard_control.c",
+              "RelativeToolTip": "keyboard_control.c",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2025-10-27T17:36:57.227Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "main.c",
+              "DocumentMoniker": "C:\\code\\source\\HerzKdb\\HerzKdb\\main.c",
+              "RelativeDocumentMoniker": "main.c",
+              "ToolTip": "C:\\code\\source\\HerzKdb\\HerzKdb\\main.c",
+              "RelativeToolTip": "main.c",
+              "ViewState": "AgIAAJcBAAAAAAAAAIAwwK4BAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2025-10-24T15:52:04.598Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
